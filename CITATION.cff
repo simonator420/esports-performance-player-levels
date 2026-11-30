@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite the associated article and this repository."
+type: software
+title: "Multidimensional assessment of psychomotor performance across esports player levels: Reproducibility package"
+authors:
+  - family-names: Salaj
+    given-names: Simon
+  - family-names: Kotas
+    given-names: Jiří
+  - family-names: Marčan
+    given-names: Daniel
+  - family-names: Lipčák
+    given-names: Adam
+repository-code: "https://github.com/simonator420/esports-performance-player-levels"
+version: "1.0.0"
+date-released: "2026-11-29"
+keywords:
+  - esports
+  - psychomotor performance
+  - player level
+  - SciTEP
+  - reproducibility
+abstract: "De-identified primary-analysis data and code for age-adjusted analyses of four SciTEP performance outcomes across self-reported esports player levels."
