@@ -12,9 +12,9 @@ DATA["player_level"] = pd.Categorical(DATA["player_level"], categories=LEVELS, o
 DATA["level_score"] = DATA["player_level"].cat.codes.astype(float)
 OUTCOMES = {
     "ppi_score": ("PPI score", 1),
-    "reaction_time_exported": ("Reaction time (exported units)", -1),
-    "action_speed_exported": ("Action time (exported actionSpeed; lower is faster)", -1),
-    "accuracy_percent": ("Accuracy (%)", 1),
+    "reaction_time_exported": ("Reaction time (ms)", -1),
+    "action_speed_exported": ("Action speed (mm/ms)", 1),
+    "accuracy_percent": ("Click hit rate (%)", 1),
 }
 rows = []
 for outcome, (label, better) in OUTCOMES.items():
