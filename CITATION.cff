@@ -12,7 +12,7 @@ authors:
   - family-names: Lipčák
     given-names: Adam
 repository-code: "https://github.com/simonator420/esports-performance-player-levels"
-version: "1.1.0"
+version: "1.2.0"
 date-released: "2026-12-05"
 keywords:
   - esports
@@ -20,4 +20,4 @@ keywords:
   - player level
   - SciTEP
   - reproducibility
-abstract: "De-identified analysis data and reproducibility code for primary and sensitivity analyses of four SciTEP performance outcomes across self-reported esports player levels."
+abstract: "De-identified analysis data, code and result tables for primary, sensitivity and extended analyses of four SciTEP performance outcomes across self-reported esports player levels."

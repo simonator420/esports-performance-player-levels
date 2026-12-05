@@ -1,0 +1,3 @@
+Question,Result,Interpretation
+Comparable repeated tests within the selected export,0,"No selected export contains multiple comparable test rows; ICC, SEM, CV and Bland-Altman reliability cannot be estimated from these files."
+Annual repeat measurements,6,Annual repeats measure change over one year and are not an estimate of within-session test-retest reliability.
